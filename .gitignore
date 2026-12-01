@@ -1,0 +1,6 @@
+.tools/
+node_modules/
+.next/
+out/
+build/
+npm-debug.log*
