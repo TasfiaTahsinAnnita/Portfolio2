@@ -924,8 +924,8 @@ export default function Home() {
     </header>
 
       {!started && <section className="hero-overlay" aria-label="Introduction">
-        <span className="eyebrow">A PORTFOLIO YOU CAN PLAY</span>
-        <h1>Building with<br/><em>purpose.</em></h1>
+        <span className="eyebrow">CSE GRADUATE · SOFTWARE · DATA SCIENCE · APPLIED AI</span>
+        <h1>Tasfia Tahsin<br/><em>Annita.</em></h1>
         <p>I am a Computer Science and Engineering graduate with a strong background in data science, machine learning, and applied artificial intelligence.</p>
         <button className="hero-cta" onClick={() => setStarted(true)}>ENTER THE WORLD <span>↗</span></button>
         <span className="hero-keys"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> OR ARROW KEYS</span>
